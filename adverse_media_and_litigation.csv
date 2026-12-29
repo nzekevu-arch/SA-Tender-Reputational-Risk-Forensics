@@ -1,0 +1,12 @@
+event_id,director_id,event_type,allegation_category,source_credibility,event_date,status
+EVT-001,DIR-001,Adverse Media,Invoicing for Work Not Performed,High,2019-06-12,Cleared Internally - Never Withdrawn
+EVT-002,DIR-001,Criminal Proceeding,Procurement Fraud & Corruption,High,2020-02-18,Struck Off Roll - Active Risk
+EVT-003,DIR-002,External Due Diligence,SCM Policy Abuse,High,2022-09-05,Active Flag
+EVT-004,DIR-001,Criminal Proceeding,Unrelated Fraud Arrest,High,2022-11-14,Active
+EVT-005,DIR-004,Adverse Media,Substandard Construction Claims,Medium,2022-04-20,Active
+EVT-006,DIR-006,Criminal Proceeding,Tender Collusion & Bribery,High,2021-07-09,Convicted
+EVT-007,DIR-006,Tender Restriction,National Treasury Defaulter,High,2021-10-01,Active
+EVT-008,DIR-008,Criminal Proceeding,Unrelated Theft & Fraud Arrest,High,2023-07-22,Active
+EVT-009,DIR-014,Adverse Media,Undisclosed Director Conflict,Medium,2023-09-10,Active
+EVT-010,DIR-013,SIU Referral,Overbilling & Kickbacks,High,2023-01-15,Active
+EVT-011,DIR-013,Tender Restriction,Municipal Blacklist,High,2023-05-01,Active

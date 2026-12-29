@@ -1,0 +1,13 @@
+bidder_id,company_name,cidb_grade,bbbee_level,tax_compliant,internal_forensic_status,external_dd_flag,blacklist_status,reputational_risk_tier
+BID-001,The Construction Company (Pty) Ltd,8CE,2,Yes,Cleared - No Substance,Flagged - Corruption & SCM Abuse,Not Blacklisted,High
+BID-002,Table Bay Civil Works (Pty) Ltd,7CE,1,Yes,No Prior Investigation,Clear,Not Blacklisted,Low
+BID-003,Helderberg Infrastructure Group,8CE,2,Yes,Under Review,Flagged - Adverse Media,Not Blacklisted,Medium
+BID-004,Overberg Roads & Paving CC,6CE,1,Yes,No Prior Investigation,Clear,Not Blacklisted,Low
+BID-005,Winelands Structural Contractors,9GB,2,No,Substantiated - Irregularity,Flagged - Criminal Case,Blacklisted,High
+BID-006,Peninsula Pipelines (Pty) Ltd,7CE,1,Yes,Cleared - No Substance,Clear,Not Blacklisted,Low
+BID-007,Cape Flats Engineering Services,6GB,3,Yes,No Prior Investigation,Flagged - Unrelated Arrest,Not Blacklisted,High
+BID-008,False Bay Utilities CC,5CE,1,Yes,No Prior Investigation,Clear,Not Blacklisted,Low
+BID-009,Atlantic Ridge Construction,8GB,2,Yes,Cleared - No Substance,Flagged - Shared Director,Not Blacklisted,Medium
+BID-010,Tygerberg Urban Builders,7CE,2,Yes,No Prior Investigation,Clear,Not Blacklisted,Low
+BID-011,Karoo Civils & Plant Hire,6CE,1,Yes,No Prior Investigation,Clear,Not Blacklisted,Low
+BID-012,West Coast Water Solutions,8CE,1,Yes,Substantiated - Overbilling,Flagged - SIU Referral,Blacklisted,High

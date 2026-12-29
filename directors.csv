@@ -1,0 +1,15 @@
+director_id,bidder_id,full_name,id_number_masked,role,appointed_date,active_flag
+DIR-001,BID-001,Thabo Mokoena,780412****081,Managing Director,2015-03-10,Yes
+DIR-002,BID-001,Nomsa Dlamini,820923****084,Financial Director,2016-07-01,Yes
+DIR-003,BID-002,Pieter van der Merwe,751105****089,CEO,2014-01-20,Yes
+DIR-004,BID-003,Sipho Ndlovu,800214****082,Operations Director,2018-05-15,Yes
+DIR-005,BID-004,Annelize Botha,850630****088,Managing Member,2019-02-01,Yes
+DIR-006,BID-005,Kagiso Sithole,790819****083,Director,2013-09-12,Yes
+DIR-007,BID-006,David Jacobs,830307****087,Managing Director,2017-11-04,Yes
+DIR-008,BID-007,Luyanda Khumalo,841222****085,Director,2020-01-15,Yes
+DIR-009,BID-008,Fatima Abrahams,880511****086,Managing Member,2021-04-01,Yes
+DIR-010,BID-009,Johan Pretorius,760728****080,Director,2016-08-22,Yes
+DIR-011,BID-010,Zanele Mthembu,870116****089,CEO,2019-10-05,Yes
+DIR-012,BID-011,Willem Visser,810903****081,Director,2017-03-18,Yes
+DIR-013,BID-012,Bongani Zwane,770525****084,Managing Director,2015-06-30,Yes
+DIR-014,BID-009,Sipho Ndlovu,800214****082,Non-Executive Director,2021-09-01,Yes
